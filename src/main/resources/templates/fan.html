@@ -14,11 +14,7 @@
        Deadpool
    </h2>
    <ul>
-       <li>Deadpool’s real name is Wade Wilson.</li>
-       <li>He is a Marvel antihero known for his humour and sarcasm. </li>
-       <li>He possesses an extraordinary healing factor. </li>
-       <li>He frequently breaks the fourth wall by talking to the audience.</li>
-       <li>He is famous for his red and black costume.</li>
+      <li th:each="fact : ${deadpoolFacts}" th:text="${fact}">Fact goes here</li>
    </ul>
    </section>
    <section class="wolverine">
@@ -26,11 +22,7 @@
        Wolverine
    </h2>
    <ul>
-       <li>Wolverine’s real name is James Howlett.</li>
-       <li>He is a mutant and a member of the X-Men.</li>
-       <li>He has retractable claws coated with adamantium</li>
-       <li>He possesses enhanced senses and rapid healing abilities</li>
-       <li>He is known for his aggressive personality and exceptional fighting skills.</li>
+       <li th:each="fact : ${wolverineFacts}" th:text="${fact}">Fact goes here</li>
 
    </ul>
    </section>

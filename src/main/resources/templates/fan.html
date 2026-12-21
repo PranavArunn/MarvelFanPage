@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Fan Page</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+   <h1 th:text="${heading}">Welcome, Merc and Mutant Fans!</h1>
+   <p class="welcome">Logged in as<span th:text="${session.username}">user</span></p>
+   <div class="characters">
+   <section class="deadpool">
+   <h2>
+       Deadpool
+   </h2>
+   <ul>
+       <li>Deadpool’s real name is Wade Wilson.</li>
+       <li>He is a Marvel antihero known for his humour and sarcasm. </li>
+       <li>He possesses an extraordinary healing factor. </li>
+       <li>He frequently breaks the fourth wall by talking to the audience.</li>
+       <li>He is famous for his red and black costume.</li>
+   </ul>
+   </section>
+   <section class="wolverine">
+   <h2>
+       Wolverine
+   </h2>
+   <ul>
+       <li>Wolverine’s real name is James Howlett.</li>
+       <li>He is a mutant and a member of the X-Men.</li>
+       <li>He has retractable claws coated with adamantium</li>
+       <li>He possesses enhanced senses and rapid healing abilities</li>
+       <li>He is known for his aggressive personality and exceptional fighting skills.</li>
+
+   </ul>
+   </section>
+   </div>
+
+
+   <form th:action="@{/logout}" method="post" class="logout">
+       <button type="submit">Logout</button>
+   </form>
+</body>
+</html>

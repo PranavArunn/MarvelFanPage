@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login Form</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+    <h1>LOGIN</h1>
+
+    <form class="login-form" th:object="${loginForm}" th:action="@{/login}" method="post">
+       <p class="error" th:if="${loginError}" th:text="${loginError}">Error</p>
+      <label th:for="*{username}"> Username: </label>
+      <input type="text" th:field="*{username}">
+      <p  class="error" th:if="${#fields.hasErrors('username')}" th:errors="*{username}" >Error!</p>
+      <label th:for="*{password}"> Password: </label>
+      <input type="password" th:field="*{password}">
+        <p class="error" th:if="${#fields.hasErrors('password')}" th:errors="*{password}" >Error!</p>
+      <button type="submit"> Login </button>
+
+
+    </form>
+    <a class="back-link" th:href="@{/}">Back to home</a>
+    <a class="back-link" th:href="@{/register}">Register</a>
+
+</body>
+</html>
